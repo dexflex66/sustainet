@@ -17,7 +17,7 @@ export default function FaultPriorityTable({
       <div className="border-b border-slate-200 p-5">
         <h2 className="text-lg font-black text-slateInk">Public fleet maintenance priority</h2>
         <p className="mt-1 text-sm text-slate-500">
-          Fault-ranked service queue for agency and O&M dispatch teams
+          Fault-ranked queue for delayed maintenance, water-use risk, and O&M dispatch
         </p>
       </div>
       <div className="overflow-x-auto">

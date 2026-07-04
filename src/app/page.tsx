@@ -82,6 +82,40 @@ export default function HomePage() {
 
       <section className="bg-white py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="grid gap-8 lg:grid-cols-[0.72fr_1.28fr] lg:items-start">
+            <div>
+              <h2 className="text-3xl font-black tracking-tight text-slateInk">
+                What judges should understand in 60 seconds
+              </h2>
+              <p className="mt-4 text-base leading-7 text-slate-600">
+                This prototype is not trying to control a pump. It proves that public fleet
+                telemetry can become farmer action, maintenance priority, and impact evidence.
+              </p>
+            </div>
+            <div className="grid gap-3 sm:grid-cols-2">
+              <ProofPoint
+                title="Specific community"
+                body="Vidarbha smallholder farmers using subsidised solar pumps for narrow irrigation windows."
+              />
+              <ProofPoint
+                title="Reliability gap"
+                body="Downtime, underperformance, delayed maintenance, dry-run risk, and water-use stress."
+              />
+              <ProofPoint
+                title="Institutional buyer"
+                body="State Nodal Agency, DISCOM, pump O&M contractor, or FPO cluster accountable for uptime."
+              />
+              <ProofPoint
+                title="Prototype proof"
+                body="Dashboard ranks the service queue; SMS turns telemetry into a simple farmer next step."
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-white py-16">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <FaultPriorityTable pumps={pumpsNeedingService} limit={6} />
         </div>
       </section>
@@ -103,6 +137,15 @@ function StoryBlock({ title, body }: { title: string; body: string }) {
     <div>
       <h2 className="text-2xl font-black text-slateInk">{title}</h2>
       <p className="mt-3 text-base leading-7 text-slate-600">{body}</p>
+    </div>
+  );
+}
+
+function ProofPoint({ title, body }: { title: string; body: string }) {
+  return (
+    <div className="rounded-lg border border-slate-200 bg-slate-50 p-5">
+      <h3 className="text-base font-black text-slateInk">{title}</h3>
+      <p className="mt-2 text-sm leading-6 text-slate-600">{body}</p>
     </div>
   );
 }

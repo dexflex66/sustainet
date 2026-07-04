@@ -30,6 +30,7 @@ SustaiNet is not a solar pump controller. It is a vendor-neutral retrofit intell
 - Better uptime reporting.
 - Evidence for subsidy programme performance.
 - Clearer farmer communication.
+- Water-use risk visibility before dry-run damage or crop stress escalates.
 
 ## Value Delivered
 
@@ -48,3 +49,7 @@ Solar pump deployment is scaling, but uptime telemetry and maintenance workflows
 - Focuses on public fleet service priority, not pump control.
 - Adds farmer SMS and impact reporting, which OEM dashboards often treat as secondary.
 - Can start as a retrofit pilot before deeper integrations.
+
+## Prototype Boundary
+
+The MVP does not need procurement integrations, field technician apps, or live hardware telemetry to be competition-ready. It needs to prove the buyer workflow: detect reliability risk, rank service, inform farmers, and quantify impact.

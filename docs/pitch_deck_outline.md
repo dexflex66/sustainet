@@ -10,7 +10,7 @@ Vidarbha smallholder farmers lose irrigation windows when subsidised solar pumps
 
 ## 3. Deployment Gap
 
-Solar pump deployment has scaled, but public fleet uptime visibility, maintenance prioritisation, and farmer communication remain weak.
+Solar pump deployment has scaled, but public fleet uptime visibility, maintenance prioritisation, water-use risk detection, and farmer communication remain weak.
 
 ## 4. SustaiNet Solution
 
@@ -19,6 +19,8 @@ Current and power sensing -> fault rules -> agency dashboard -> farmer SMS -> im
 ## 5. Prototype Demo Screenshots
 
 Homepage, district dashboard, agency priority table, farmer SMS page, impact calculator.
+
+Speaker note: dashboard plus SMS is the prototype because agencies need dispatch priority and farmers need simple action, not more raw telemetry.
 
 ## 6. Impact Model
 

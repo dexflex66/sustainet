@@ -13,9 +13,10 @@ The buyer is not an individual farmer. The buyer is the institution responsible 
 What the prototype proves:
 
 - Vidarbha smallholder community is specific and visible.
-- Energy reliability gap is concrete: downtime, underperformance, delayed maintenance, and dry-run risk.
+- Energy reliability gap is concrete: downtime, underperformance, delayed maintenance, dry-run risk, and water-use stress.
 - Dashboard plus SMS is enough to prove the workflow before hardware pilots.
 - Impact can be reported as recovered irrigation hours, avoided farmer loss, diesel avoided, and CO2 avoided.
+- The buyer is institutional because uptime accountability sits with agencies, DISCOMs, O&M contractors, and FPO clusters, not individual farmers.
 
 Why Schneider Electric:
 
@@ -27,3 +28,7 @@ Why Schneider Electric:
 First 60-second judge risk:
 
 A judge may mistake SustaiNet for another pump controller. The answer is direct: SustaiNet sits above controllers and pump OEMs. It is the retrofit monitoring, prioritisation, advisory, and impact layer for public fleets.
+
+Second judge risk:
+
+A judge may see "dashboard" and assume generic IoT. The answer is that SustaiNet is shaped around the public solar-pump fleet workflow: fault classification, service priority, farmer SMS, and subsidy impact reporting.

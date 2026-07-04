@@ -16,6 +16,8 @@ The first community is Vidarbha smallholder solar-pump farmers. When a pump is o
 
 Open the homepage and state the wedge: raw current and power signals become service decisions. Then open the district dashboard and show 20 simulated public solar-pump assets with status, voltage, current, power, runtime, uptime, and service score.
 
+Use this sentence while the dashboard is visible: "The point is not remote pump control; the point is deciding which public assets need service before farmers lose another irrigation window."
+
 ## 1:45-2:15 Agency Workflow
 
 Open the agency page. Show total pumps, dispatchable service cases, lost irrigation hours, and the maintenance priority table. Explain that the buyer is a State Nodal Agency, DISCOM, pump O&M contractor, or FPO cluster.
@@ -31,3 +33,9 @@ Open the impact page. Explain recovered irrigation hours, avoided farmer income 
 ## 2:50-3:00 Schneider Fit
 
 SustaiNet improves reliability of decentralised clean energy infrastructure without forcing agencies into one OEM stack. That fits Schneider Electric's energy management, sustainability, and public infrastructure strengths.
+
+## What A Judge May Misunderstand
+
+- They may think SustaiNet is a solar pump controller. Correct it immediately: it is the intelligence layer above controllers.
+- They may ask why SMS matters. Answer: farmers need action, agencies need dashboards.
+- They may ask why buyers pay. Answer: public fleets need uptime proof, dispatch priority, and impact reporting.

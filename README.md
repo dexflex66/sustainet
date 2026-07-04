@@ -39,6 +39,17 @@ The specific community is Vidarbha smallholder farmers who depend on reliable ir
 
 The prototype is intentionally dashboard-plus-SMS. For a competition MVP, that is enough to prove the core wedge: raw electrical telemetry can become dispatch decisions for agencies and simple next steps for farmers without replacing existing pump controllers.
 
+## Submission Proof Checklist
+
+1. Specific community: Vidarbha smallholder solar-pump farmers who depend on narrow irrigation windows.
+2. Energy reliability gap: pump downtime, underperformance, delayed maintenance, dry-run risk, and water-use stress.
+3. Buyer: State Nodal Agency, DISCOM, pump O&M contractor, or FPO cluster.
+4. Not a controller: SustaiNet sits above existing pump controllers and OEM systems as a retrofit intelligence layer.
+5. Prototype sufficiency: the dashboard proves agency prioritisation; SMS proves farmer actionability.
+6. Business model: pilot setup, per-pump SaaS, retrofit kit margin, and O&M analytics.
+7. Impact: recovered irrigation hours, avoided farmer income loss, avoided diesel, and avoided CO2.
+8. First 60-second risk: a judge may assume this is generic IoT monitoring unless the public-fleet buyer and non-controller positioning are stated immediately.
+
 ## Architecture
 
 ```text
