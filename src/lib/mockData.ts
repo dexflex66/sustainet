@@ -22,5 +22,6 @@ export const demoImpact = estimateImpact({
   pumpsServiced: pumpsNeedingService.length,
   avgHoursRecoveredPerPump: 2.8,
   cropValuePerHour: 650,
-  dieselLitresPerHour: 0.9
+  dieselLitresPerHour: 0.9,
+  kitsRedeployed: 2
 });

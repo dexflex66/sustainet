@@ -5,7 +5,8 @@ const assumptions = [
   "Average recovered runtime per repaired pump: 2.8 hours per day",
   "Crop value protected per irrigation hour: Rs 650",
   "Diesel fallback avoided: 0.9 litres per irrigation hour",
-  "CO2 factor: 2.68 kg per litre of diesel"
+  "CO2 factor: 2.68 kg per litre of diesel",
+  "Kits redeployed is a demo circularity assumption, not an audited field figure"
 ];
 
 export default function ImpactPage() {
@@ -42,6 +43,10 @@ export default function ImpactPage() {
         <ImpactMetric label="Diesel litres avoided" value={demoImpact.dieselEquivalentAvoided} />
         <ImpactMetric label="CO2 kg avoided" value={demoImpact.co2EmissionsAvoidedKg} />
       </section>
+      <p className="mt-4 rounded-lg border border-slate-200 bg-white p-4 text-sm font-semibold leading-6 text-slate-600 shadow-panel">
+        Demo circularity assumption: {demoImpact.kitsRedeployed} retrofit kits redeployed from
+        decommissioned pumps to active pumps.
+      </p>
     </main>
   );
 }

@@ -27,6 +27,7 @@ export type ImpactInputs = {
   avgHoursRecoveredPerPump: number;
   cropValuePerHour: number;
   dieselLitresPerHour: number;
+  kitsRedeployed?: number;
 };
 
 export type ImpactResult = {
@@ -34,4 +35,5 @@ export type ImpactResult = {
   farmerIncomeLossAvoided: number;
   dieselEquivalentAvoided: number;
   co2EmissionsAvoidedKg: number;
+  kitsRedeployed: number;
 };

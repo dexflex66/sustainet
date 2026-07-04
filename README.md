@@ -6,6 +6,13 @@ The app uses mock current and power sensing data to detect pump downtime, underp
 
 SustaiNet is not a solar pump controller. It is a vendor-neutral retrofit intelligence layer for public solar-pump fleets.
 
+## Rubric Alignment
+
+- Affordable: the business model uses pilot setup and per-pump SaaS pricing, documented in the Business Model section.
+- Sustainable: the retrofit kit is designed for field repair and redeployment, documented in the Hardware and Circularity section.
+- Innovative: the dashboard and SMS pages show how current and power signals become service priority and farmer advisories.
+- Local: the concept is anchored in Vidarbha smallholder farmers and includes a local technician workforce model in `src/lib/localWorkforce.ts`.
+
 ## Setup
 
 ```bash
@@ -65,6 +72,7 @@ Key files:
 - `src/lib/pumpSimulator.ts`: deterministic generation of 20 realistic pump readings.
 - `src/lib/faultRules.ts`: offline, underperforming, dry-run risk, and motor-fault classification.
 - `src/lib/impactModel.ts`: impact calculation functions.
+- `src/lib/localWorkforce.ts`: mock local technician assignments across Vidarbha talukas.
 - `src/app/dashboard/page.tsx`: district dashboard.
 - `src/app/agency/page.tsx`: agency service queue.
 - `src/app/farmer/page.tsx`: SMS preview page.
@@ -89,6 +97,18 @@ Problem -> Community -> Demo -> Impact -> Business model -> Schneider fit
 4. Impact: connect service cases to recovered irrigation hours, avoided income loss, diesel avoided, and CO2 avoided.
 5. Business model: agencies and O&M contractors pay per monitored pump for uptime proof, lower avoidable site visits, and better subsidy accountability.
 6. Schneider fit: SustaiNet strengthens public solar-pump reliability without locking agencies into one pump OEM.
+
+## Local Workforce
+
+Retrofit rollout depends on local installation and service capacity, not only software. The MVP includes a mock workforce of named technicians across Vidarbha talukas. In a field rollout, technicians would be trained to install the retrofit sensing kit, verify current and power readings, respond to service-priority cases, and redeploy kits when pumps are replaced or decommissioned.
+
+## Hardware and Circularity
+
+The retrofit kit is assumed to use standard, field-serviceable components rather than sealed proprietary modules. The kit is designed to be uninstalled and redeployed to a different pump if one pump is decommissioned. The impact page includes a simple "kits redeployed" counter as a demo circularity assumption, not an audited field figure.
+
+## Schneider Fit
+
+SustaiNet is a complementary telemetry layer for public solar-pump fleets. A future implementation could integrate with Schneider's automation and monitoring ecosystem, including EcoStruxure-style platforms, so agencies can combine field retrofit data with broader energy management workflows. This repository does not claim an existing partnership, endorsement, or integration.
 
 ## Business Model
 

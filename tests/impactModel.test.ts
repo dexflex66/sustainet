@@ -8,13 +8,15 @@ describe("estimateImpact", () => {
         pumpsServiced: 10,
         avgHoursRecoveredPerPump: 2.5,
         cropValuePerHour: 600,
-        dieselLitresPerHour: 0.8
+        dieselLitresPerHour: 0.8,
+        kitsRedeployed: 3
       })
     ).toEqual({
       irrigationHoursRecovered: 25,
       farmerIncomeLossAvoided: 15000,
       dieselEquivalentAvoided: 20,
-      co2EmissionsAvoidedKg: 53.6
+      co2EmissionsAvoidedKg: 53.6,
+      kitsRedeployed: 3
     });
   });
 });

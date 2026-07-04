@@ -18,6 +18,7 @@ export function estimateImpact(inputs: ImpactInputs): ImpactResult {
     irrigationHoursRecovered,
     farmerIncomeLossAvoided,
     dieselEquivalentAvoided,
-    co2EmissionsAvoidedKg
+    co2EmissionsAvoidedKg,
+    kitsRedeployed: inputs.kitsRedeployed ?? Math.max(1, Math.round(inputs.pumpsServiced * 0.12))
   };
 }
